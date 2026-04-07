@@ -1,0 +1,7 @@
+{
+  "name": "workflow-definition-v2",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
