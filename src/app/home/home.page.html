@@ -1,20 +1,39 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Blank
-    </ion-title>
-  </ion-toolbar>
-</ion-header>
+<ion-content >
+  <div class="flex flex-col" style="height: 100%;">
+    <!-- Toolbar -->
+    <div class="shrink-0">
+      <p-toolbar>
+        <ng-template #start>
+          <p-button icon="pi pi-plus" class="mr-2" text severity="secondary" />
+          <p-button icon="pi pi-print" class="mr-2" text severity="secondary" />
+          <p-button icon="pi pi-upload" text severity="secondary" />
+        </ng-template>
+        <ng-template #center>
+          <p-iconfield iconPosition="left">
+            <p-inputicon class="pi pi-search" />
+            <input type="text" pInputText placeholder="Search" />
+          </p-iconfield>
+        </ng-template>
+        <ng-template #end>
+          <p-splitbutton label="Save" [model]="items" severity="primary" />
+        </ng-template>
+      </p-toolbar>
+    </div>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
+    <!-- Body -->
+    <div class="flex flex-1 min-h-0">
+      <!-- Left Sidebar -->
+      <div class="w-1/5  border-r overflow-auto px-4">
+        <h1 class="page-title !text-left">Palette</h1>
+      </div>
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+      <!-- Main -->
+      <app-canvas-board class="flex-1 min-w-0 overflow-auto flex flex-col"></app-canvas-board>
+
+      <!-- Right Sidebar -->
+      <div class="w-1/5  border-l  overflow-auto px-4">
+        <h1 class="page-title !text-left">Inspector</h1>
+      </div>
+    </div>
   </div>
 </ion-content>

@@ -34,4 +34,57 @@
 
 /* @import "@ionic/angular/css/palettes/dark.always.css"; */
 /* @import "@ionic/angular/css/palettes/dark.class.css"; */
-@import '@ionic/angular/css/palettes/dark.system.css';
+// @import '@ionic/angular/css/palettes/dark.system.css';
+@import "primeicons/primeicons.css";
+
+/* Custom Fonts - LINE Seed Sans */
+@font-face {
+  font-family: 'LINE Seed Sans';
+  font-style: normal;
+  font-weight: 300;
+  src: url('/assets/font/LINE_Seed_Sans_V1.003/Web/WOFF2/LINESeedSans_W_Th.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'LINE Seed Sans';
+  font-style: normal;
+  font-weight: 400;
+  src: url('/assets/font/LINE_Seed_Sans_V1.003/Web/WOFF2/LINESeedSans_W_Rg.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'LINE Seed Sans';
+  font-style: normal;
+  font-weight: 500;
+  src: url('/assets/font/LINE_Seed_Sans_V1.003/Web/WOFF2/LINESeedSans_W_He.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'LINE Seed Sans';
+  font-style: normal;
+  font-weight: 700;
+  src: url('/assets/font/LINE_Seed_Sans_V1.003/Web/WOFF2/LINESeedSans_W_Bd.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'LINE Seed Sans';
+  font-style: normal;
+  font-weight: 900;
+  src: url('/assets/font/LINE_Seed_Sans_V1.003/Web/WOFF2/LINESeedSans_W_XBd.woff2') format('woff2');
+}
+
+/* Tailwind CSS */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    font-family: 'LINE Seed Sans', sans-serif;
+  }
+}
+
+.page-title {
+  @apply my-4 text-pretty text-center text-lg font-medium text-primary md:text-2xl;
+  @apply transition-all duration-300 ease-in-out;
+}

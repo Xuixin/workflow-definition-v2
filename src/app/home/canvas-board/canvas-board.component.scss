@@ -1,0 +1,9 @@
+#canvasContainer {
+  @apply bg-gray-200;
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+}
